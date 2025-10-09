@@ -1,0 +1,59 @@
+:root {
+  --background: #fff;
+  --title1: #303f45;
+  --title2: #a5acac;
+}
+
+body {
+  background-color: var(--background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0;
+  padding-bottom: 10vh;
+}
+
+.fullname {
+  width: 90%;
+  text-align: left;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.fullname h1 {
+  margin: 0;
+  line-height: 0.9;
+  padding-left: 20vh;
+  font-family: "Arial Black", sans-serif;
+  font-style: italic;
+}
+
+.name {
+  color: var(--title1);
+}
+
+.lastname {
+  color: var(--title2);
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 4px;
+  width: 90%;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.column {
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
